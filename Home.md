@@ -3,6 +3,12 @@ Gachon university software department 2020~2021 Graduation Project.
 ## **1. Title**
 This is an application that measures similarity by comparing frequencies with the original sound by inputting sound from the user. By showing the difference between frequencies, you can identify how different sounds are and align them more similarly.
 ## 2. Team member information
+Student_ID|Name
+----|----
+201635813|Park JungHun
+201635827|Oh TaeHo
+|Choi DooHyuk
+201835490|Lee SoYoung
 ## 3. Description
 After receiving sound input from the user, it measures the similarity between the input sound and the original sound by comparing the frequency with the original sound, and helps to show the difference between the frequency of the original sound and the frequency of the input sound to become similar to the original sound.
 ## 4. Key features
