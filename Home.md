@@ -15,13 +15,13 @@ After receiving sound input from the user, it measures the similarity between th
 It can be used in various fields related to sound(e.f. voice imitation ~ instrument tuning), and by measuring similarity, you can visually see how different your current sound is from the sound you want to make, and by looking at the frequency difference, you can see how closer you are to the sound you want to make.
 ## 5. Required technologies for implementation
 ## 6. Timeline
-Month|20. April|20. May|20. June|20. July|20. August|20. September|20. October|20. November|20. December|21. January|21. Faburary|21. March
-----|----|----|----|----|----|----|----|----|----|----|----|----|
-Select Idea|O|O| | | | | | | | | | 
-Find related technologies| | |O|O|O| | | | | | | 
-Make Layout| | |O|O|O| | | | | | | 
-Implement Voice recognition| | | | |O|O| | | | | | 
-Implement visualizing Waveform| | | | | |O|O| | | | | 
-Implement waveform comparison| | | | | | | |O|O| | | 
-Combine functions| | | | | | | | |O|O|O| 
-Combine functions with UI| | | | | | | | | | |O|O 
+Month|20. April|20. May|20. June|20. July|20. August|20. September|20. October|20. November|20. December|21. January|21. Faburary|21. March|21. April|21. May|21. June
+----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----
+Select Idea|O|O| | | | | | | | | | | | | 
+Search related technologies| | |O|O| | | | | | | | | | | 
+Make Layout| | |O|O| | | | | | | | | | | 
+Implement Speach recognition| | | | |O| | | | | | | | | | 
+Implement Web Audio API| | | | | |O|O| | | | | | | | 
+Implement FFT Algorithm| | | | | | |O|O|O| | | | | | 
+Implement Euclid Algorithm| | | | | | | | | |O|O|O| | | 
+Merge All Function| | | | | | | | | | | | |O|O|O
