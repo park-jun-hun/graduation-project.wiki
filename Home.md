@@ -7,7 +7,7 @@ Student_ID|Name
 ----|----
 201635813|Park JungHun
 201635827|Oh TaeHo
-201835536|Choi DooHyeok
+201835536|Choi DuHyeok
 201835490|Lee SoYoung
 ## 3. Description
 After receiving sound input from the user, it measures the similarity between the input sound and the original sound by comparing the frequency with the original sound, and helps to show the difference between the frequency of the original sound and the frequency of the input sound to become similar to the original sound.
