@@ -28,4 +28,6 @@ Library|Usage
 CodePen|Layout, Music import
 Firebase|Save the required data in local
 ## 6. Api
-Teachable Machine: Trained code provided by teachable manchine
+API|Usage
+----|----
+Teachable Machine|Trained code provided by teachable manchine
