@@ -14,13 +14,18 @@ It is a program that receives input from the original data and user-recorded dat
 When you want to practice vocal mimicry as a personal talent, you can evaluate your vocal mimicry through our program.
 And programs can also be used for work requiring voice distinction (e.g., to ferret out criminals involved in voice crime).
 ## 4. Installation environment
-React-native: Application layout setting
-Redux: Manage user information
-GroomIDE: Manage and create web pages
-Teachable Machine: Learning sound data and output results
-Python, Firebase: Database
+Installation Environment|Usage
+----|----
+React-native|Application layout setting
+Redux|Manage user information
+GroomIDE|Manage and create web pages
+Teachable Machine|Learning sound data and output results
+Python|Create graphs for speech
+Firebase|Database
 ## 5. Library
-CodePen: Layout, Music import
-Firebase: Save the required data in local
+Library|Usage
+----|----
+CodePen|Layout, Music import
+Firebase|Save the required data in local
 ## 6. Api
 Teachable Machine: Trained code provided by teachable manchine
