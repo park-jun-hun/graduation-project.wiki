@@ -1,6 +1,6 @@
 # Similarity measurement with sound frequency reading: Graduation Project
 
-<img src="https://user-images.githubusercontent.com/57743934/121785271-d2db2200-cbf3-11eb-92db-1d3ef5c36f74.png" width="200px" height="200px">
+<p align="center"><img src="https://user-images.githubusercontent.com/57743934/121785271-d2db2200-cbf3-11eb-92db-1d3ef5c36f74.png" width="200px" height="200px"></p>
 
 It is a program that receives input from the original data and user-recorded data to determine the similarity between the two voices.
 When you want to practice vocal mimicry as a personal talent, you can evaluate your vocal mimicry through our program.
