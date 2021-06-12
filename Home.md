@@ -26,11 +26,11 @@ expo start
 
 Then, we will select template
     
-a) blank
+    a) blank
 
     Empty Template
 
-b) tabs
+    b) tabs
 
     Template with multiple pages created through react-navigation
 
