@@ -37,3 +37,6 @@ expo start
     b) tabs
 
         Template with multiple pages created through react-navigation
+
+## Example
+![결과](https://user-images.githubusercontent.com/57743934/121785116-d6ba7480-cbf2-11eb-8e48-cea2e2f8d0b8.png)
