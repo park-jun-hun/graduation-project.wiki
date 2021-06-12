@@ -14,6 +14,18 @@ npm install expo-cli --global
 </code>
 </pre>
 
+3. Create Startup File
+
+<pre>
+<code>
+expo init projectName
+cd projectName
+expo start
+</code>
+</pre>
+
+Then, we will select template
+
 ## **1. Title**
 나도 소리꾼이다
 ## 3. Project Overview
