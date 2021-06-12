@@ -8,8 +8,9 @@ Gachon university software department 2020~2021 Graduation Project.
 
 2. Install expo cli
 
+<pre>
 npm install expo-cli --global
-
+</pre>
 
 ## **1. Title**
 나도 소리꾼이다
