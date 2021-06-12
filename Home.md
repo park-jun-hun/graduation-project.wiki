@@ -9,7 +9,9 @@ Gachon university software department 2020~2021 Graduation Project.
 2. Install expo cli
 
 <pre>
+<code>
 npm install expo-cli --global
+</code>
 </pre>
 
 ## **1. Title**
