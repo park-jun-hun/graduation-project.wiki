@@ -24,7 +24,7 @@ expo start
 </code>
 </pre>
 
-Then, we will select template
+    Then, we will select template
     
 a) blank
 
