@@ -1,2 +1,6 @@
 ## Google Teachable Machine
 ![teachable 구조](https://user-images.githubusercontent.com/57743934/121784211-ade3b080-cbed-11eb-8170-c03e6195bc73.png)
+
+It receives a spectrogram and passes through a series of layers of Conv2D and Max Pooling.
+At the end, there are a number of Dense Layers where dropout layers are deployed to reduce overfitting during training.
+Finally, an output is an array of probability values that can represent one of each class learned to recognize.
