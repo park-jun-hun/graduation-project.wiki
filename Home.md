@@ -2,13 +2,6 @@
 Gachon university software department 2020~2021 Graduation Project.
 ## **1. Title**
 나도 소리꾼이다
-## 2. Team member information
-Student_ID|Name
-----|----
-201635813|Park JungHun
-201635827|Oh TaeHo
-201835536|Choi DuHyeok
-201835490|Lee SoYoung
 ## 3. Project Overview
 It is a program that receives input from the original data and user-recorded data to determine the similarity between the two voices.
 When you want to practice vocal mimicry as a personal talent, you can evaluate your vocal mimicry through our program.
