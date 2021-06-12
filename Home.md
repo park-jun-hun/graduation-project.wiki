@@ -1,5 +1,4 @@
 # Similarity measurement with sound frequency reading: Graduation Project
-Gachon university software department 2020~2021 Graduation Project.
 
 It is a program that receives input from the original data and user-recorded data to determine the similarity between the two voices.
 When you want to practice vocal mimicry as a personal talent, you can evaluate your vocal mimicry through our program.
