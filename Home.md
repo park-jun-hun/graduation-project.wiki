@@ -24,7 +24,15 @@ expo start
 </code>
 </pre>
 
-Then, we will select template
+    Then, we will select template
+    
+    1. blank
+
+        Empty Template
+
+    2. tabs
+
+        Template with multiple pages created through react-navigation
 
 ## **1. Title**
 나도 소리꾼이다
