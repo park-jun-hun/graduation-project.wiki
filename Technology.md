@@ -10,3 +10,6 @@ Finally, an output is an array of probability values that can represent one of e
 
 ## Compare spectrogram
 ![비교](https://user-images.githubusercontent.com/57743934/121795305-8242e380-cc4a-11eb-9478-a80d07701baf.PNG)
+Compare spectrogram values by interval
+Set a constant threshold and don't set a difference lower than threshold to error, but a difference higher than threshold to error.
+Numericalizing the similarity between two music sources using the errors obtained.
