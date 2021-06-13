@@ -54,8 +54,7 @@ expo start
 2) Run on emulator
 </pre>
 
-<p align="center"><img src="https://user-images.githubusercontent.com/57743934/121794718-96d0ad00-cc45-11eb-9b8e-43f2fae669c7.png" width="600px" height="300px"></p>
-![실행](https://user-images.githubusercontent.com/57743934/121794718-96d0ad00-cc45-11eb-9b8e-43f2fae669c7.png)
+<p align="center"><img src="https://user-images.githubusercontent.com/57743934/121794809-49087480-cc46-11eb-9d47-bcdf894afdda.png" width="600px" height="300px"></p>
 
 ## Example
 ![결과](https://user-images.githubusercontent.com/57743934/121785116-d6ba7480-cbf2-11eb-8e48-cea2e2f8d0b8.png)
