@@ -55,6 +55,3 @@ expo start
 </pre>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/57743934/121794809-49087480-cc46-11eb-9d47-bcdf894afdda.png" width="900px" height="450px"></p>
-
-## Example
-![결과](https://user-images.githubusercontent.com/57743934/121785116-d6ba7480-cbf2-11eb-8e48-cea2e2f8d0b8.png)
