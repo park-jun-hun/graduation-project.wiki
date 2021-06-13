@@ -54,5 +54,7 @@ expo start
 2) Run on emulator
 </pre>
 
+![실행](https://user-images.githubusercontent.com/57743934/121794718-96d0ad00-cc45-11eb-9b8e-43f2fae669c7.png)
+
 ## Example
 ![결과](https://user-images.githubusercontent.com/57743934/121785116-d6ba7480-cbf2-11eb-8e48-cea2e2f8d0b8.png)
