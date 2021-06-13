@@ -54,6 +54,7 @@ expo start
 2) Run on emulator
 </pre>
 
+<p align="center"><img src="https://user-images.githubusercontent.com/57743934/121794718-96d0ad00-cc45-11eb-9b8e-43f2fae669c7.png" width="600px" height="300px"></p>
 ![실행](https://user-images.githubusercontent.com/57743934/121794718-96d0ad00-cc45-11eb-9b8e-43f2fae669c7.png)
 
 ## Example
