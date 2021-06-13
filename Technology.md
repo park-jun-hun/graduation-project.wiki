@@ -7,3 +7,5 @@ Finally, an output is an array of probability values that can represent one of e
 
 ### Example
 ![예시](https://user-images.githubusercontent.com/57743934/121786473-e6d65200-cbfa-11eb-9d03-5008cb37ff43.png)
+
+## Compare spectrogram
