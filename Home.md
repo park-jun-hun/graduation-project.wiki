@@ -7,11 +7,11 @@ When you want to practice vocal mimicry as a personal talent, you can evaluate y
 And programs can also be used for work requiring voice distinction (e.g., to ferret out criminals involved in voice crime).
 
 ## Build
-1. Install nodejs
+### 1. Install nodejs
 
     https://nodejs.org/ko/download/
 
-2. Install expo cli
+### 2. Install expo cli
 
 <pre>
 <code>
@@ -19,7 +19,7 @@ npm install expo-cli --global
 </code>
 </pre>
 
-3. Create Startup File
+### 3. Create Startup File
 
 <pre>
 <code>
@@ -29,7 +29,7 @@ expo start
 </code>
 </pre>
 
-    Then, we will select template
+    Then, we will select a template
     
     a) blank
 
@@ -38,6 +38,21 @@ expo start
     b) tabs
 
         Template with multiple pages created through react-navigation
+
+
+### 4. When a project file is created, execute it through the command below in that path.
+<pre>
+<code>
+expo start
+</code>
+</pre>
+
+### 5. Run Program
+**Run QR code generated on web page(Choose between two choice)**
+<pre>
+1) Launch via expo application
+2) Run on emulator
+</pre>
 
 ## Example
 ![결과](https://user-images.githubusercontent.com/57743934/121785116-d6ba7480-cbf2-11eb-8e48-cea2e2f8d0b8.png)
