@@ -9,3 +9,4 @@ Finally, an output is an array of probability values that can represent one of e
 ![예시](https://user-images.githubusercontent.com/57743934/121786473-e6d65200-cbfa-11eb-9d03-5008cb37ff43.png)
 
 ## Compare spectrogram
+![비교](https://user-images.githubusercontent.com/57743934/121795305-8242e380-cc4a-11eb-9478-a80d07701baf.PNG)
