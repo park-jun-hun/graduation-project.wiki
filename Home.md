@@ -6,6 +6,9 @@ It is a program that receives input from the original data and user-recorded dat
 When you want to practice vocal mimicry as a personal talent, you can evaluate your vocal mimicry through our program.
 And programs can also be used for work requiring voice distinction (e.g., to ferret out criminals involved in voice crime).
 
+## Presentation Link
+https://youtu.be/t2EKcT09kE4
+
 ## Build
 ### 1. Install nodejs
 
